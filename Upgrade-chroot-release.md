@@ -30,7 +30,7 @@ Or follow these instructions in a crosh shell:
 **3.** `sudo do-release-upgrade`
 
 --------
-After the upgrade, whether it be by the graphical method or the command line, *it is important to make sure that crouton is updated*:
+After the upgrade, *whether it be by the graphical method or the command line*, **_it is important to make sure that crouton is updated_**:
 
 * `sudo sh ~/Downloads/crouton -n <chroot_name>`**`-u`**
 
