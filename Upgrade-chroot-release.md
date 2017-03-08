@@ -2,7 +2,7 @@
 
 ## End of Life releases
 
-crouton nominally doesn't support EOL releases of distros, but feel free to file a bug and we'll try to fix things that break.
+crouton nominally doesn't support EOL releases of distros, but feel free to [file a bug](https://github.com/dnschneid/crouton/issues/new) and we'll try to fix things that break.
 
 | Release name | Release # | End-Of-Life date |
 | --- | --- | :--- |
@@ -10,11 +10,13 @@ crouton nominally doesn't support EOL releases of distros, but feel free to file
 | `utopic`  | 14.10 | reached EOL on 23 July 2015
 | `vivid`   | 15.04 | reached EOL on 04 February 2016
 
-See [Ubuntu wiki](https://wiki.ubuntu.com/Releases) for a full list.
+See the [Ubuntu wiki](https://wiki.ubuntu.com/Releases) for a full list.
 
 
-To upgrade to a more recent version of Ubuntu, you can use this graphical method:
-* __[Ubuntu's update manager](http://www.ubuntu.com/download/desktop/upgrade)__
+#### To upgrade to a more recent version of Ubuntu -
+You can use this graphical method:
+
+- __[Ubuntu's update manager](http://www.ubuntu.com/download/desktop/upgrade)__
 
 Or follow these instructions in a crosh shell:  
 
