@@ -7,9 +7,6 @@ crouton nominally doesn't support EOL releases of distros, but feel free to file
 | Release name | Release # | End-Of-Life date |
 | --- | --- | :--- |
 | **`precise`** | **12.04** | **_will reach EOL in April 2017_**
-| `quantal` | 12.10 | reached EOL on 18 April 2014
-| `raring`  | 13.04 | reached EOL on 27 January 2014
-| `saucy`   | 13.10 | reached EOL on 17 July 2014
 | `utopic`  | 14.10 | reached EOL on 23 July 2015
 | `vivid`   | 15.04 | reached EOL on 04 February 2016
 
@@ -21,16 +18,17 @@ To upgrade to a more recent version of Ubuntu, you can use this graphical method
 
 Or follow these instructions in a crosh shell:  
 
-- [ ] `sudo enter-chroot -n <chroot_name>` (replace `<chroot_name>` with the name of your chroot, e.g. `precise`)
+1. `sudo enter-chroot -n <chroot_name>` (replace `<chroot_name>` with the name of your chroot, e.g. `precise`)
 
-- [ ] `sudo apt-get install update-manager-core python-apt`
-- [ ] `sudo do-release-upgrade`
+2. `sudo apt-get install update-manager-core python-apt`
+3. `sudo do-release-upgrade`
 
-After the upgrade, *it is important to make sure that crouton is updated*:
-- [ ] `sudo sh ~/Downloads/crouton -n <chroot_name>`**`-u`**
+--------
+After the upgrade, whetehr it be by the graphical method or the command line *it is important to make sure that crouton is updated*:
+- `sudo sh ~/Downloads/crouton -n <chroot_name>`**`-u`**
 
 By default, the name of a chroot is its release name (e.g. a `precise` chroot's name is `precise`).  After an upgrade, you end up with a `xenial` chroot, whose name is `precise`. Confusing? You can easily rename it with:
-- [ ] `sudo edit-chroot precise -m xenial`
+- `sudo edit-chroot precise -m xenial`
 
 --------
 ### Upgrade from LTS to non-LTS
