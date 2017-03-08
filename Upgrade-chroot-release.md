@@ -6,7 +6,7 @@ crouton nominally doesn't support EOL releases of distros, but feel free to [fil
 
 | Release name | Release # | End-Of-Life date |
 | --- | --- | :--- |
-| **`precise`** | **12.04** | **_will reach EOL in April 2017_**
+| **`precise`** | **12.04 LTS** | **_will reach EOL in April 2017_**
 | `utopic`  | 14.10 | reached EOL on 23 July 2015
 | `vivid`   | 15.04 | reached EOL on 04 February 2016
 
