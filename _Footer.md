@@ -1,1 +1,1 @@
-Since precise is on the cusp of being EOL'd (and Xenial will soon be made the default release in [#2833](https://github.com/dnschneid/crouton/pull/2833)), please upgrade your chroot or install a new one with -r xenial.
+Since precise is on the cusp of being EOL'd (and Xenial will soon be made the default release in [#2833](https://github.com/dnschneid/crouton/pull/2833)), please upgrade your chroot or install a new one with `-r xenial`.
