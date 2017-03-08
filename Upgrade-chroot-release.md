@@ -12,7 +12,7 @@ crouton nominally doesn't support EOL releases of distros, but feel free to file
 
 See [Ubuntu wiki](https://wiki.ubuntu.com/Releases) for a full list.
 
---------
+
 To upgrade to a more recent version of Ubuntu, you can use this graphical method:
 * __[Ubuntu's update manager](http://www.ubuntu.com/download/desktop/upgrade)__
 
@@ -36,7 +36,7 @@ By default, the name of a chroot is its release name (e.g. a `precise` chroot's 
 
 LTS releases (e.g. `precise`, 12.04) are supported by Ubuntu for 5 years.  By default, they will not upgrade to non-LTS release (e.g. `quantal` 12.10).  If you really want to do that, edit `/etc/update-manager/release-upgrades` and replace `Prompt=lts` by `Prompt=normal`.
 
---------
+
 # Debian
 
 Following the Debian guide and updating the chroot should work. (untested)
