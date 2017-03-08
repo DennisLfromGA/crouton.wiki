@@ -28,13 +28,16 @@ Or follow these instructions in a crosh shell:
 After the upgrade, whether it be by the graphical method or the command line, *it is important to make sure that crouton is updated*:
 - `sudo sh ~/Downloads/crouton -n <chroot_name>`**`-u`**
 
-By default, the name of a chroot is its release name (e.g. a `precise` chroot's name is `precise`).  After an upgrade, you end up with a `xenial` chroot, whose name is `precise`. Confusing? You can easily rename it with:
+By default, the name of a chroot is its release name (e.g. a `precise` chroot's name is `precise`).  
+After an upgrade, you end up with a `xenial` chroot, whose name is `precise`.  Confusing? You can easily rename it with:
 - `sudo edit-chroot precise -m xenial`
 
 --------
 ### Upgrade from LTS to non-LTS
 
-LTS releases (e.g. `precise`, 12.04) are supported by Ubuntu for 5 years.  By default, they will not upgrade to non-LTS release (e.g. `quantal` 12.10).  If you really want to do that, edit `/etc/update-manager/release-upgrades` and replace `Prompt=lts` by `Prompt=normal`.
+LTS releases (e.g. `precise`, 12.04) are supported by Ubuntu for 5 years.  
+By default, they will not upgrade to non-LTS release (e.g. `quantal` 12.10).  
+If you really want to do that, edit `/etc/update-manager/release-upgrades` and replace `Prompt=lts` by `Prompt=normal`.
 
 
 # Debian
