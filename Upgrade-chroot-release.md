@@ -18,7 +18,8 @@ To upgrade to a more recent version of Ubuntu, you can use this graphical method
 
 Or follow these instructions in a crosh shell:  
 
-1. `sudo enter-chroot -n <chroot_name>` (replace `<chroot_name>` with the name of your chroot, e.g. `precise`)
+1. `sudo enter-chroot -n <chroot_name>`  
+    NOTE: (replace `<chroot_name>` with the name of your chroot, e.g. `precise`)
 
 2. `sudo apt-get install update-manager-core python-apt`
 3. `sudo do-release-upgrade`
