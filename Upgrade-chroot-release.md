@@ -12,8 +12,9 @@ crouton nominally doesn't support EOL releases of distros, but feel free to [fil
 
 See the [Ubuntu wiki](https://wiki.ubuntu.com/Releases) for a full list.
 
-## To upgrade to a more recent version of Ubuntu:
 > Since `precise` is on the cusp of being EOL'd (and `xenial` will soon be made the default release in [#2833](https://github.com/dnschneid/crouton/pull/2833)), please upgrade your `precise` chroot(s) as shown below or install a new one with `-r xenial`.
+
+## To upgrade to a more recent version of Ubuntu:
 
 You can use this graphical method *in* your chroot:
 
