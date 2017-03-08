@@ -22,19 +22,22 @@ You can use this graphical method *in* your chroot:
 
 Or follow these instructions in a crosh shell:  
 
-1. `sudo enter-chroot -n <chroot_name>`  
+**1.** `sudo enter-chroot -n <chroot_name>`  
     NOTE: (replace `<chroot_name>` with the name of your chroot, e.g. `precise`)
 
-2. `sudo apt-get install update-manager-core python-apt`
-3. `sudo do-release-upgrade`
+**2.** `sudo apt-get install update-manager-core python-apt`
+
+**3.** `sudo do-release-upgrade`
 
 --------
 After the upgrade, whether it be by the graphical method or the command line, *it is important to make sure that crouton is updated*:
-- `sudo sh ~/Downloads/crouton -n <chroot_name>`**`-u`**
+
+* `sudo sh ~/Downloads/crouton -n <chroot_name>`**`-u`**
 
 By default, the name of a chroot is its release name (e.g. a `precise` chroot's name is `precise`).  
 After an upgrade, you end up with a `xenial` chroot, whose name is `precise`.  Confusing? You can easily rename it with:
-- `sudo edit-chroot precise -m xenial`
+
+* `sudo edit-chroot precise -m xenial`
 
 --------
 ### Upgrade from LTS to non-LTS
