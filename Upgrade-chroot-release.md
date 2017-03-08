@@ -1,6 +1,6 @@
 # Ubuntu
 
-## End of Life releases
+## End of Life releases:
 
 crouton nominally doesn't support EOL releases of distros, but feel free to [file a bug](https://github.com/dnschneid/crouton/issues/new) and we'll try to fix things that break.
 
@@ -12,9 +12,8 @@ crouton nominally doesn't support EOL releases of distros, but feel free to [fil
 
 See the [Ubuntu wiki](https://wiki.ubuntu.com/Releases) for a full list.
 
-
-#### To upgrade to a more recent version of Ubuntu -
-You can use this graphical method:
+## To upgrade to a more recent version of Ubuntu:
+You can use this graphical method *in* your chroot:
 
 - __[Ubuntu's update manager](http://www.ubuntu.com/download/desktop/upgrade)__
 
@@ -40,7 +39,6 @@ After an upgrade, you end up with a `xenial` chroot, whose name is `precise`.  C
 LTS releases (e.g. `precise`, 12.04) are supported by Ubuntu for 5 years.  
 By default, they will not upgrade to non-LTS release (e.g. `quantal` 12.10).  
 If you really want to do that, edit `/etc/update-manager/release-upgrades` and replace `Prompt=lts` by `Prompt=normal`.
-
 
 # Debian
 
